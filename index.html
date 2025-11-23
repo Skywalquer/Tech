@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Loja Tech - Produtos gamers e eletrônicos de alta performance com ótimos preços."/>
+    <title>Loja Tech</title>
+    <link rel="stylesheet" href="Loja-Tech.css" />
+    <link rel="icon" href="WhatsApp Image 2025-05-23 at 10.00.25.jpeg" type="image/jpeg" sizes="192x192" /> 
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header class="header">
+
+        <!-- Botão Hamburguer -->
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <h1>Loja Tech</h1>
+
+        <!-- Botão do Carrinho -->
+        <button id="cartButton" class="cart-button" aria-label="Abrir carrinho">
+            <svg class="cart-icon" viewBox="0 0 24 24">
+                <path d="M17 18a2 2 0 0 1 2 2 2 2 0 0 1-2 2 2 2 0 0 1-2-2c0-1.11.89-2 2-2zM1 2h3.27l.94 2H20a1 1 0 0 1 1 1c0 .17-.05.34-.12.5l-3.58 6.47c-.34.61-1 1.03-1.8 1.03H8.1l-.9 1.63-.03.12a.25.25 0 0 0 .25.25H19v2H7a2 2 0 0 1-2-2c0-.35.09-.68.24-.96l1.36-2.45L3 4H1V2zm6 16a2 2 0 0 1 2 2 2 2 0 0 1-2 2 2 2 0 0 1-2-2c0-1.11.89-2 2-2zm9-7l2.78-5H6.14l2.36 5H16z"/>
+            </svg>
+            <span id="cartCount" class="cart-count">0</span>
+        </button>
+
+        <!-- Menu do Carrinho -->
+        <div class="cart-menu" id="cartMenu">
+            <h3>Seu Carrinho</h3>
+            <ul id="cartItemsList"></ul>
+
+            <p id="emptyMessage" style="text-align:center; display:none;">Carrinho vazio.</p>
+
+            <p><strong>Total:</strong> <span id="cartTotal">R$ 0,00</span></p>
+
+            <button id="clearCart">Esvaziar Carrinho</button>
+            <button id="checkoutButton">Finalizar Compra</button>
+        </div>
+
+    </header>
+
+    <!-- ================ MENU LATERAL ================ -->
+    <nav class="nav" id="navMenu">
+        <ul>
+            <li><a href="#" data-category="all" class="active">Todos</a></li>
+            <li><a href="#" data-category="fone">Fones</a></li>
+            <li><a href="#" data-category="teclado">Teclados</a></li>
+            <li><a href="#" data-category="mouse">Mouse</a></li>
+            <li><a href="#" data-category="controle">Controles</a></li>
+            <li><a href="#" data-category="pc">PC Gamer</a></li>
+            <li><a href="#" data-category="cadeira">Cadeiras</a></li>
+            <li><a href="#" data-category="microfone">Microfones</a></li>
+        </ul>
+    </nav>
+
+    <!-- ================ BARRA DE BUSCA ================ -->
+    <section class="search-container">
+        <div class="search-bar">
+            <input type="text" placeholder="Buscar produtos..." id="searchInput" />
+        </div>
+    </section>
+
+    <!-- ================ BANNER ================ -->
+    <section class="banner">
+        <img src="banner (2).jpeg" alt="Banner promocional" />
+        <div class="banner-text">
+            <h2>Bem-vindo à Loja Tech</h2>
+            <p>Os melhores produtos gamers com preços imperdíveis!</p>
+        </div>
+    </section>
+
+    <!-- ================ PRODUTOS ================= -->
+    <main>
+        <div class="products">
+
+            <div class="product" data-name="fone bluetooth" data-category="fone">
+                <img src="Fones-02.jpg" alt="Fone Bluetooth" />
+                <h2>Fone Bluetooth</h2>
+                <p>Som de alta qualidade sem fios.</p>
+                <p>R$ 149,90</p>
+                <a href="cadastro.html" class="buy-button">Comprar</a>
+            </div>
+
+            <div class="product" data-name="teclado sem fio" data-category="teclado">
+                <img src="Teclado-02.jpg" alt="Teclado Gamer" />
+                <h2>Teclado Sem Fio</h2>
+                <p>Teclado Gamer à prova d'água.</p>
+                <p>R$ 149,90</p>
+                <a href="cadastro.html" class="buy-button">Comprar</a>
+            </div>
+
+            <div class="product" data-name="controle xbox" data-category="controle">
+                <img src="controle-02.png" alt="Controle de Xbox X\S" />
+                <h2>Controle de Xbox X\S</h2>
+                <p>Analógicos magnéticos de alta performance.</p>
+                <p>R$ 349,90</p>
+                <a href="cadastro.html" class="buy-button">Comprar</a>
+            </div>
+
+            <div class="product" data-name="mouse gamer" data-category="mouse">
+                <img src="Mouse.jfif" alt="Mouse Gamer" />
+                <h2>Mouse Gamer</h2>
+                <p>Sensibilidade de alta qualidade.</p>
+                <p>R$ 169,90</p>
+                <a href="cadastro.html" class="buy-button">Comprar</a>
+            </div>
+
+            <div class="product" data-name="mouse padding" data-category="mouse">
+                <img src="Mouse Padding.jfif" alt="Mouse Padding" />
+                <h2>Mouse Padding</h2>
+                <p>Alta durabilidade com base antiderrapante.</p>
+                <p>R$ 89,90</p>
+                <a href="cadastro.html" class="buy-button">Comprar</a>
+            </div>
+
+            <div class="product" data-name="pc gamer" data-category="pc">
+                <img src="Pc.jfif" alt="PC Gamer" />
+                <h2>PC Gamer</h2>
+                <p>Desempenho de alta qualidade para jogos.</p>
+                <p>R$ 4.999,00</p>
+                <a href="cadastro.html" class="buy-button">Comprar</a>
+            </div>
+
+            <div class="product" data-name="cadeira gamer" data-category="cadeira">
+                <img src="cadeira.jfif" alt="Cadeira Gamer" />
+                <h2>Cadeira Gamer</h2>
+                <p>Conforto e ergonomia para longas sessões.</p>
+                <p>R$ 1.499,90</p>
+                <a href="cadastro.html" class="buy-button">Comprar</a>
+            </div>
+
+            <div class="product" data-name="teclado samurai" data-category="teclado">
+                <img src="teclado gamer personalizado de samurai.jfif" alt="Teclado Gamer Personalizado de Samurai" />
+                <h2>Teclado Gamer Samurai</h2>
+                <p>Key Switches Mecânicos de Alta Performance.</p>
+                <p>R$ 299,90</p>
+                <a href="cadastro.html" class="buy-button">Comprar</a>
+            </div>
+
+            <div class="product" data-name="microfone" data-category="microfone">
+                <img src="Microfone.jfif" alt="Microfone" />
+                <h2>Microfone</h2>
+                <p>Captação de áudio de alta qualidade.</p>
+                <p>R$ 499,90</p>
+                <a href="cadastro.html" class="buy-button">Comprar</a>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Sobre Nós</h3>
+                <p>A Loja Tech traz os melhores produtos gamers com qualidade e preços acessíveis.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Contato</h3>
+                <p>Email: contato@lojatech.com</p>
+                <p>Telefone: (11) 1234-5678</p>
+            </div>
+            <div class="footer-section">
+                <h3>Redes Sociais</h3>
+                <div class="social-icons">
+                    <a href="#">📱</a>
+                    <a href="#">💻</a>
+                    <a href="#">📷</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 Loja Tech. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- ================= SCRIPT DO SITE ================= -->
+    <script src="script.js"></script>
+
+</body>
+</html>
